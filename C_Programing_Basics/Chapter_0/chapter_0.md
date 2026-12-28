@@ -112,3 +112,6 @@ Explanation:
 3. They are processed before the compiler translates the program into machine-level instructions.
 
 4. #include and #define are two of the most commonly used directives.
+
+
+<!-- 28-12-2026 -->
